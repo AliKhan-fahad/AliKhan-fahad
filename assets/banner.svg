@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Fahad Ali Khan, .NET Engineer">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1830"/>
+      <stop offset="1" stop-color="#123d55"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1" y2="0">
+      <stop offset="0" stop-color="#45d6c7"/>
+      <stop offset="1" stop-color="#7ab8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="270" rx="20" fill="url(#bg)"/>
+  <path d="M0 214H1200M0 174H1200M0 134H1200M0 94H1200M0 54H1200" stroke="#89b9c9" stroke-opacity=".08"/>
+  <path d="M790 0V270M870 0V270M950 0V270M1030 0V270M1110 0V270" stroke="#89b9c9" stroke-opacity=".08"/>
+  <path d="M780 215C855 200 880 95 940 116S1020 211 1080 140L1200 66" fill="none" stroke="url(#accent)" stroke-width="3" stroke-opacity=".7"/>
+  <circle cx="940" cy="116" r="7" fill="#45d6c7"/><circle cx="1080" cy="140" r="7" fill="#7ab8ff"/>
+  <rect x="58" y="48" width="56" height="5" rx="3" fill="url(#accent)"/>
+  <text x="58" y="113" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="47">Fahad Ali Khan</text>
+  <text x="60" y="154" fill="#aee6e3" font-family="Segoe UI, Arial, sans-serif" font-size="22">.NET Engineer  ·  Enterprise workflows  ·  Data &amp; GIS</text>
+  <text x="60" y="217" fill="#c5d5e4" font-family="Segoe UI, Arial, sans-serif" font-size="17">Turning operational requirements into reliable APIs and usable systems</text>
+</svg>
